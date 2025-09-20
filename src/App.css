@@ -1,4 +1,4 @@
- .row{
+ /* .row{
   display: flex;
   justify-content: space-evenly;
   align-items: center;
@@ -15,4 +15,87 @@
 
  .board-container{
   margin: 50px;
- }
+ } */
+
+/* General app styling */
+body {
+  background: radial-gradient(circle at top left, #a1c4fd, #c2e9fb); /* light purple & blue */
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+/* Board container */
+.board-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background: rgba(20, 20, 40, 0.6);
+  padding: 30px;
+  border-radius: 25px;
+  box-shadow: 0 15px 35px rgba(0, 0, 50, 0.5);
+  backdrop-filter: blur(10px);
+  width: 360px;
+}
+
+/* Row container */
+.row {
+  display: flex;
+  gap: 15px;
+}
+
+/* Individual squares */
+.square {
+  background: linear-gradient(145deg, #a18cff, #6ea0ff); /* light purple to blue */
+  border-radius: 20px;
+  border: 2px solid #ffffff50;
+  height: 100px;
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #fff;
+  text-shadow: 0 0 8px #6ea0ff, 0 0 16px #a18cff;
+}
+
+.square:hover {
+  transform: scale(1.15);
+  background: linear-gradient(145deg, #6ea0ff, #a18cff);
+  box-shadow: 0 0 15px #6ea0ff, 0 0 30px #a18cff, 0 0 45px #6ea0ff;
+}
+
+/* Winner text */
+.board-container h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #fff;
+  font-size: 1.5rem;
+  text-shadow: 0 0 8px #6ea0ff, 0 0 16px #a18cff;
+}
+
+/* Play again button */
+button {
+  padding: 12px 25px;
+  border: none;
+  background: linear-gradient(135deg, #6ea0ff, #a18cff);
+  color: white;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(110, 160, 255, 0.6);
+}
+
+button:hover {
+  background: linear-gradient(135deg, #a18cff, #6ea0ff);
+  transform: scale(1.1);
+  box-shadow: 0 0 20px #6ea0ff, 0 0 40px #a18cff;
+}
